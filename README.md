@@ -27,7 +27,7 @@ I enjoy experimenting with Android and HyperOS, building small tools,
 breaking things on purpose, finding out why they break, and turning
 those experiments into useful projects.
 
-    </td>
+  </td>
   </tr>
 </table>
 
