@@ -14,7 +14,7 @@
   <tr>
     <td>
 
-### I'm Sep
+<h3 align="left">I'm Sep</h3>
 
 <p align="center">
   <img src="./sep-kernel-quest.gif" alt="SEP Kernel Quest" width="100%">
