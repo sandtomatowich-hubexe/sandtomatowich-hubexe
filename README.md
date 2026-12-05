@@ -9,9 +9,12 @@
 
 ---
 
-## About
 
-I'm Sep.
+<table>
+  <tr>
+    <td>
+
+### I'm Sep
 
 <p align="center">
   <img src="./sep-kernel-quest.gif" alt="SEP Kernel Quest" width="100%">
@@ -23,6 +26,11 @@ debugging and learning how things work underneath the surface.
 I enjoy experimenting with Android and HyperOS, building small tools,
 breaking things on purpose, finding out why they break, and turning
 those experiments into useful projects.
+
+    </td>
+  </tr>
+</table>
+
 
 ```text
 focus
