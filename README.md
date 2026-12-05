@@ -31,6 +31,8 @@ those experiments into useful projects.
   </tr>
 </table>
 
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=sandtomatowich-hubexe.sandtomatowich-hubexe)
+![GitHub Stars](https://img.shields.io/github/stars/sandtomatowich-hubexe?style=flat&logo=github)
 
 ```text
 focus
